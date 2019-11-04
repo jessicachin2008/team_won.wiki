@@ -56,3 +56,9 @@ We will be upfront about our work ethics and production of work. If there is a c
 [7] Best, Mary (2019). _Open Your Eyes About Too Little Shut-Eye_. Retrieved from https://bettersleep.org/research/lack-of-sleep-a-public-health-epidemic/
 
 [8] National Sleep Foundation (2019). _Why An All-Nighter Can Be Harmful To Your Health_. Retrieved from https://www.sleepfoundation.org/articles/why-all-nighter-can-be-harmful-your-health
+
+[9] 60+ Examples of Interactive Sliders in E-Learning #52 (undated). Retrieved from https://community.articulate.com/articles/interactive-sliders-elearning-examples
+
+[10] 2 Methods to Hide or Show Specific Lines in a Line Chart in Your Excel Worksheet (2019). Retrieved from https://www.datanumen.com/blogs/2-methods-hide-show-specific-lines-line-chart-excel-worksheet/
+
+[11] Wikipedia contributors (2019). Retrieved from https://en.wikipedia.org/wiki/Scatter_plot
