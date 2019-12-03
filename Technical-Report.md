@@ -86,8 +86,8 @@ Data Type,
 Measurement Type
 
 **Gender**,
-1 = male, 0 = female
-Boolean
+1 = male, 0 = female,
+Boolean,
 Nominal
 
 **ClassYear**,
