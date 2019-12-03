@@ -37,7 +37,7 @@ Since the problem involves the person making the decision to alter his sleeping 
 
 1. Does sleep have an adverse effect on GPA, mental health, and social well-being?
 
-2. How does the process of getting to bed affect people’s sleep patterns?
+2. How does the action one does before going to bed affect people’s sleep patterns?
 
 ## The Data Set(s)
 
@@ -80,9 +80,9 @@ The strengths of our project is allowing other college students to understand th
 ## Appendix 1: Data Dictionary
 
 
-**Variable Name**
-Description
-Data Type
+**Variable Name**,
+Description,
+Data Type,
 Measurement Type
 
 **Gender**,
