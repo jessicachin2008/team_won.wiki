@@ -94,135 +94,135 @@ Nominal
 1 = first year,
 2 = second year,
 3 = third year,
-4 = senior 
-Integer
+4 = senior,
+Integer,
 Ordinal
 
 **LarkOwl**,
-Early riser or night owl? Lark, Neither, or Owl
-String
+Early riser or night owl? Lark, Neither, or Owl,
+String,
 Nominal
 
 **NumEarlyClass**,
-Number of classes per week before 9 am
-Integer
+Number of classes per week before 9 am,
+Integer,
 Ratio
 
 **EarlyClass**,
 Indicator for any early classes. 
-0 = No early class
-1 = Has early class
-Boolean
+0 = No early class,
+1 = Has early class,
+Boolean,
 Nominal
 
 **GPA**,
-Grade point average (0 - 4 scale) 
-Double
+Grade point average (0 - 4 scale),
+Double,
 Ratio
 
 **ClassesMissed**,
-Number of classes missed in a semester
-Integer
+Number of classes missed in a semester,
+Integer,
 Ratio
 
 **CognitionZscore**,
-Z-score on a test of cognitive skills
-Double
+Z-score on a test of cognitive skills,
+Double,
 Ratio
 
 **PoorSleepQuality**,
-Measure of sleep quality (higher values are poorer sleep) 
-Integer
+Measure of sleep quality (higher values are poorer sleep), 
+Integer,
 Interval
 
 **DepressionScore**,
-Measure of degree of depression 
-Integer
+Measure of degree of depression, 
+Integer,
 Interval
 
 **AnxietyScore**,
-Measure of amount of anxiety 
-Integer
+Measure of amount of anxiety, 
+Integer,
 Interval
 
 **StressScore**,
-Measure of amount of stress 
-Integer
+Measure of amount of stress, 
+Integer,
 Interval
 
 **DepressionStatus**,
-Coded depression score: normal (0-9), moderate (10-20), or severe (21-35)
-String
+Coded depression score: normal (0-9), moderate (10-20), or severe (21-35),
+String,
 Ordinal
 
 **AnxietyStatus**,
-Coded anxiety score: normal (0-7), moderate (8-14), or severe (15-26)
-String
+Coded anxiety score: normal (0-7), moderate (8-14), or severe (15-26),
+String,
 Ordinal
 
 **Stress**,
-Coded stress score: normal (0-14) or high (15-37)
-String
+Coded stress score: normal (0-14) or high (15-37),
+String,
 Ordinal
 
 **DASScore**,
-Combined score for depression, anxiety and stress
-Integer
+Combined score for depression, anxiety and stress,
+Integer,
 Ordinal
 
 **Happiness**,
-Measure of degree of happiness (Number)
-Integer
+Measure of degree of happiness (Number),
+Integer,
 Ordinal
 
 **AlcoholUse**,
-Self-reported: Abstain, Light, Moderate, or Heavy
-String
+Self-reported: Abstain, Light, Moderate, or Heavy,
+String,
 Ordinal
 
 **Drinks**,
-Number of alcoholic drinks per week
-Integer
+Number of alcoholic drinks per week,
+Integer,
 Ordinal
 
 **WeekdayBed**,
-Average weekday bedtime (24.0 = midnight)
-Double
+Average weekday bedtime (24.0 = midnight),
+Double,
 Ratio
 
 **WeekdayRise**,
-Average weekday rise time (8.0 = 8am)
-Double
+Average weekday rise time (8.0 = 8am),
+Double,
 Ratio
 
 **WeekdaySleep**,
-Average hours of sleep on weekdays
-Double
+Average hours of sleep on weekdays,
+Double,
 Ratio
 
 **WeekendBed**,
-Average weekend bedtime (24.0 = midnight) 
-Double 
+Average weekend bedtime (24.0 = midnight), 
+Double,
 Ratio
 
 **WeekendRise**,
-Average weekend rise time (8.0 = 8am) 
-Double
+Average weekend rise time (8.0 = 8am), 
+Double,
 Ratio
 
 **WeekendSleep**,
-Average hours of sleep on weekend days 
-Double 
+Average hours of sleep on weekend days, 
+Double,
 Ratio
 
 **AverageSleep**,
-Average hours of sleep for all days 
-Double
+Average hours of sleep for all days, 
+Double,
 Ratio
 
 **AllNighter**,
-Had an all-nighter this semester? 1 = yes, 0 = no
-Boolean
+Had an all-nighter this semester? 1 = yes, 0 = no,
+Boolean,
 Nominal
 
 
