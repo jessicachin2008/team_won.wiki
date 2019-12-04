@@ -54,7 +54,7 @@ https://www.statcrunch.com/app/index.php?dataid=2007549
 
 2. For the second visualization, we will create an interactive bar slider that shows the benefits and drawbacks for having a certain amount of sleep. We would have multiple sections with the scale being hours of sleep. For example, if the user scrolls to 8 hours of sleep, it would show a resulting image displaying sleep deprivation status. This visualization will be using data that has been already collected and processed. The information is shown in a histogram.
 
-3. For the third visualization, we will have text input that take in values and will show a histogram of a calculated happiness score. The user will be able to input their amount of hours slept, their depression level, anxiety level, stress level, and number of drinks. These various input will allow the user to click the stimulate button and view their line of regression. We created this function to allow the user to see how they are affected by their various scores and apply this to their own lives. 
+3. For the third visualization, we will have text input that take in values and will show a histogram of a calculated happiness score. The user will be able to input their amount of hours slept, their depression level, anxiety level, stress level, and number of drinks. These various input will allow the user to click the stimulate button and view their histogram. We created this function to allow the user to see how they are affected by their various scores and apply this to their own lives. 
 
 ## Technical Description of Shiny Application
 
